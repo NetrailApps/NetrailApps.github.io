@@ -11,6 +11,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@500;600;700&family=Noto+Sans+JP:wght@400;500;600;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="./style.css" />
   </head>
   <body class="product-page product-purple">
     <header class="site-header">
@@ -20,6 +21,7 @@
       </a>
       <nav aria-label="ページナビゲーション">
         <a href="#features">特長</a>
+        <a href="#guide">使い方</a>
         <a href="#details">アプリ情報</a>
         <a href="#support">サポート</a>
       </nav>
@@ -29,11 +31,11 @@
       <section class="product-hero">
         <div class="product-copy">
           <a class="back-link" href="../">← アプリ一覧へ</a>
-          <p class="eyebrow">Batch resize for iPhone &amp; iPad</p>
+          <p class="eyebrow">MagicResize · iPhone &amp; iPad</p>
           <h1>たくさんの写真も、<br /><span>まとめて軽やかに。</span></h1>
           <p class="lead">お気に入りのカメラで撮った写真を、あとからまとめてリサイズ。たくさんの写真もワンタッチで軽やかに整理できます。</p>
           <a class="primary-button" href="https://apps.apple.com/jp/app/id1068046113" target="_blank" rel="noreferrer">App Storeで見る <span aria-hidden="true">↗</span></a>
-          <p class="store-note">無料・アプリ内課金あり｜iPhone・iPad対応</p>
+          <p class="store-note">iPhone・iPad対応</p>
         </div>
         <div class="product-icon-wrap">
           <div class="product-glow"></div>
@@ -63,7 +65,58 @@
           <article><span aria-hidden="true">⌕</span><div><h3>写真を絞り込む</h3><p>撮影日や画像サイズを手がかりに、対象の写真を効率よく選択。</p></div></article>
           <article><span aria-hidden="true">↔</span><div><h3>長押しでプレビュー</h3><p>写真一覧で長押しすると、リサイズ後の仕上がりを処理前に確認できます。</p></div></article>
         </div>
-        <p class="recovery-note"><strong>削除も安心：</strong>削除したオリジナル写真は「写真」アプリの「最近削除した項目」へ移動するため、誤って削除しても復元できます。</p>
+        <p class="recovery-note"><strong>削除も安心：</strong>削除したオリジナル写真は「写真」アプリの「最近削除した項目」へ移動するため、誤って削除しても「最近削除した項目」に残っている間は復元できます。完全に削除する場合は「写真」アプリで操作してください。<br />「写真」アプリでお気に入りに設定した写真は、MagicResizeの削除対象から保護されます。</p>
+      </section>
+
+      <section class="guide-section" id="guide">
+        <div class="section-heading">
+          <div><p class="eyebrow">How to use</p><h2>選んで、確かめて、<br />まとめてリサイズ。</h2></div>
+          <p>はじめにリサイズ設定を開き、仕上がりのサイズや画質、保存先を設定してください。</p>
+        </div>
+        <div class="guide-grid">
+          <figure>
+            <a href="./assets/MagicResize-ListView.jpg" target="_blank" rel="noreferrer" aria-label="写真一覧画面の画像を新しいタブで拡大表示"><img src="./assets/MagicResize-ListView.jpg" alt="MagicResizeの写真一覧画面。写真を選び、下部のツールバーから設定・リサイズを操作します。" width="1010" height="2196" loading="lazy" /></a>
+            <figcaption>写真一覧画面</figcaption>
+          </figure>
+          <div class="guide-copy">
+            <p class="eyebrow">01 · Select &amp; preview</p><h3>対象の写真を選ぶ</h3>
+            <p>写真をタップして選択・解除。上部のチェックマークでまとめて選び、丸で囲まれた×で選択を解除できます。写真一覧を更新したいときは、回転矢印のボタンを使います。</p>
+            <h3>長押しで仕上がりを確認</h3>
+            <p>写真を長押しするとプレビューが開きます。オリジナルとリサイズ後の画像を切り替えて比較し、サイズ・画質・Exif・位置情報の設定を調整できます。</p>
+            <h3>リサイズして保存</h3>
+            <p>下のツールバーの「リサイズ」で、選択した写真をまとめて処理。設定したアルバムに保存できます。</p>
+            <div class="guide-key"><strong>写真一覧の表示</strong><p>写真ごとに幅×高さのピクセル数とJPEGなどの画像形式を表示します。ハートはお気に入り、位置情報のマークは撮影場所の情報が含まれていることを示します。</p></div>
+          </div>
+        </div>
+        <div class="guide-grid guide-settings">
+          <figure>
+            <a href="./assets/MagicResize-Setting.jpg" target="_blank" rel="noreferrer" aria-label="リサイズ設定画面の画像を新しいタブで拡大表示"><img src="./assets/MagicResize-Setting.jpg" alt="MagicResizeのリサイズ設定画面。検索条件、サイズ、画質、Exif、位置情報、保存先、オリジナル削除を設定できます。" width="1010" height="2196" loading="lazy" /></a>
+            <figcaption>リサイズ設定画面</figcaption>
+          </figure>
+          <div class="guide-copy">
+            <p class="eyebrow">02 · Resize settings</p><h3>検索条件で絞り込む</h3>
+            <p>アルバム、撮影日の開始日・終了日、写真のサイズを指定して検索できます。サイズのUnder／Overや写真の並び順も選べます。位置情報がある写真だけに絞り込むことも可能です。</p>
+            <h3>サイズ・画質・写真の情報を設定</h3>
+            <p>リサイズ後のサイズと画質、JPG／HEICの保存形式を設定します。Exifと位置情報をそれぞれ含めるか選べるので、用途に応じて調整できます。</p>
+            <h3>保存先と処理後の動作を選ぶ</h3>
+            <p>保存するアルバムと、リサイズ後にオリジナルを削除するかを設定します。お気に入りの写真は、削除を有効にしても保護されます。</p>
+            <div class="guide-key"><strong>設定を反映するには</strong><p>右上のチェックマークで変更を反映します。左上の×で変更を取り消して閉じます。</p></div>
+          </div>
+        </div>
+        <div class="guide-grid guide-preview">
+          <figure>
+            <a href="./assets/MagicResize-PreView.jpg" target="_blank" rel="noreferrer" aria-label="プレビュー画面の画像を新しいタブで拡大表示"><img src="./assets/MagicResize-PreView.jpg" alt="MagicResizeのプレビュー画面。オリジナルとリサイズ後の幅・高さ・容量を比較し、サイズ・画質・フォーマットを調整できます。" width="1010" height="2196" loading="lazy" /></a>
+            <figcaption>プレビュー画面</figcaption>
+          </figure>
+          <div class="guide-copy">
+            <p class="eyebrow">03 · Compare &amp; adjust</p><h3>画像と容量を見比べる</h3>
+            <p>「オリジナル」と「リサイズ後」を選んで画像を切り替えます。それぞれの幅・高さ・容量を確認しながら、仕上がりを比較できます。</p>
+            <h3>仕上がりをその場で調整</h3>
+            <p>サイズに加え、低画質・標準・高画質・最高画質の画質設定と、JPG／HEICのフォーマットを選べます。</p>
+            <h3>共有ボタンから送る</h3>
+            <p>右上の共有ボタンから共有操作へ進めます。写真一覧に戻るときは、左上の×でプレビューを閉じます。</p>
+          </div>
+        </div>
       </section>
 
       <section class="details-section" id="details">
@@ -72,9 +125,11 @@
           <div><dt>対応デバイス</dt><dd>iPhone・iPad</dd></div>
           <div><dt>対応OS</dt><dd>iOS / iPadOS 15.0以降</dd></div>
           <div><dt>カテゴリ</dt><dd>写真／ビデオ</dd></div>
-          <div><dt>対応言語</dt><dd>日本語・英語</dd></div>
+          <div><dt>画像形式</dt><dd>HEIF対応（Version 2.0.0以降）</dd></div>
         </dl>
       </section>
+
+      <section class="history-section"><details><summary>過去のアップデート履歴</summary><p class="archive-note">旧サイトに記載されていた履歴です。</p><dl class="history-list"><div><dt><time datetime="2021-10-20">2021/10/20</time> · Version 2.2.9</dt><dd>iOS 11のサポートを終了。</dd></div><div><dt><time datetime="2020-10-11">2020/10/11</time> · Version 2.1.0</dt><dd>iOS 14をサポート。</dd></div><div><dt><time datetime="2020-07-11">2020/07/11</time> · Version 2.0.0</dt><dd>HEIFフォーマットをサポート。</dd></div><div><dt><time datetime="2020-05-26">2020/05/26</time> · Version 1.1.5</dt><dd>iOS 13、ダークモードをサポート。</dd></div><div><dt><time datetime="2018-10-17">2018/10/17</time> · Version 1.1.0</dt><dd>iOS 12・Super Retina Displayに対応。リサイズ設定を更新。</dd></div><div><dt><time datetime="2017-09-15">2017/09/15</time> · Version 1.0.5</dt><dd>iOS 11でクラッシュする不具合を修正。</dd></div><div><dt><time datetime="2016-04-06">2016/04/06</time> · Version 1.0.3</dt><dd>iCloudフォトライブラリー利用時、インターネットに接続していない環境でクラッシュする不具合を修正。</dd></div><div><dt><time datetime="2016-03-16">2016/03/16</time> · Version 1.0.2</dt><dd>iCloudフォトライブラリー利用時にクラッシュする場合がある不具合を修正。</dd></div></dl></details></section>
 
       <section class="support-section" id="support">
         <div><p class="eyebrow">Support</p><h2>MagicResize サポート</h2><p>ご質問、不具合のご報告、ご意見はこちらからお寄せください。</p></div>
